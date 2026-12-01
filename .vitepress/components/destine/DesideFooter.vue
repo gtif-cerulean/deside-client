@@ -1,5 +1,6 @@
 <script setup>
 import { onMounted } from 'vue';
+import { withBase } from 'vitepress';
 
 onMounted(async () => {
   if (!import.meta.env.SSR) {
@@ -57,7 +58,7 @@ onMounted(async () => {
       <a class="frame-link" href="https://platform.destine.eu/code-of-conduct/" target="_blank">Code of Conduct</a>
       <a class="frame-link" href="https://platform.destine.eu/terms-and-conditions/" target="_blank">Terms and Conditions</a>
       <a class="frame-link" href="https://platform.destine.eu/privacy-policies/" target="_blank">Privacy Policies</a>
-      <a class="frame-link" href="https://platform.destine.eu/cookie-policy/" target="_blank">Cookie Policy</a>
+      <a class="frame-link" :href="withBase('/cookie-settings')">Cookie Policy</a>
       <a class="frame-link" href="https://platform.destine.eu/legal-notice/" target="_blank">Legal Notice</a>
       <div class="mobile-link">
         <hr>

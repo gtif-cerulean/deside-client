@@ -14,6 +14,26 @@ export default defineConfig({
       'script',
       {},
       `window.__DESIDE_VITE_STAC_ENDPOINT__ = ${JSON.stringify(stacEndpoint)};`
+    ],
+    [
+      'script',
+      {},
+      `
+        var _paq = (window._paq = window._paq || []);
+        _paq.push(["requireCookieConsent"]);
+        _paq.push(["enableLinkTracking"]);
+        (function () {
+          var u = "https://nix.eox.at/piwik/";
+          _paq.push(["setTrackerUrl", u + "matomo.php"]);
+          _paq.push(["setSiteId", "11"]);
+          var d = document,
+            g = d.createElement("script"),
+            s = d.getElementsByTagName("script")[0];
+          g.async = true;
+          g.src = u + "matomo.js";
+          s.parentNode.insertBefore(g, s);
+        })();
+      `
     ]
   ],
   vite: {
@@ -50,5 +70,15 @@ export default defineConfig({
       // { text: 'Stories', link: '/stories/' },
       // { text: 'Editor', link: '/editor/' }
     ],
+    theme: {
+      brandConfig: {
+        analytics: {
+          siteId: 11,
+        },
+        legal: {
+          privacyPolicy: 'https://platform.destine.eu/privacy-policies/',
+        },
+      },
+    },
   }
 })
