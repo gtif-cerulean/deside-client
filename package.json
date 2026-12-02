@@ -7,13 +7,11 @@
     "docs:preview": "vitepress preview"
   },
   "dependencies": {
-    "@eodash/eodash": "5.10.0",
+    "@eodash/eodash": "5.11.0",
+    "@eox/pages-theme-eox": "^2.4.0",
     "feather-icons": "^4.29.2",
     "mustache": "^4.2.0",
-    "vitepress": "^1.5.0",
-    "vue": "^3.4.21"
-  },
-  "overrides": {
-    "@eodash/stac": "^0.2.0"
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.26"
   }
 }
