@@ -74,6 +74,9 @@ export default defineConfig({
       brandConfig: {
         analytics: {
           siteId: 11,
+          activity: {
+            preset: "all",
+          },
         },
         legal: {
           privacyPolicy: 'https://platform.destine.eu/privacy-policies/',
