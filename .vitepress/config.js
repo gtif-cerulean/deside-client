@@ -75,7 +75,16 @@ export default defineConfig({
         analytics: {
           siteId: 11,
           activity: {
-            preset: "all",
+            preset: "essential",
+            include: [
+              "eo-dash:*",
+              "eox-itemfilter:search",
+              "eox-chart:click:action",
+            ],
+            exclude: [
+              "eo-dash:map-view-change",
+              "eo-dash:map-button-open"
+            ],
           },
         },
         legal: {
