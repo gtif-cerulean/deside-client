@@ -1,9 +1,7 @@
 // https://vitepress.dev/guide/custom-theme
 import { h } from "vue";
-import { useRoute } from "vitepress";
 import DefaultTheme from "vitepress/theme-without-fonts";
 import CookieBanner from "@eox/pages-theme-eox/src/components/CookieBanner.vue";
-import CookieSettings from "@eox/pages-theme-eox/src/components/CookieSettings.vue";
 import {
   trackEoxActivity,
   trackRouterNavigation,
@@ -13,14 +11,8 @@ import {
 export default {
   extends: DefaultTheme,
   Layout: () => {
-    const route = useRoute();
     return h("div", { class: "deside-theme-root" }, [
-      h(DefaultTheme.Layout, null, {
-        "not-found": () =>
-          !import.meta.env.SSR && route.path.endsWith("/cookie-settings")
-            ? h(CookieSettings)
-            : undefined,
-      }),
+      h(DefaultTheme.Layout),
       !import.meta.env.SSR ? h(CookieBanner) : null,
     ]);
   },
