@@ -43,8 +43,7 @@
  *   in custom container, badges, etc.
  * -------------------------------------------------------------------------- */
 
-
- :root {
+:root {
   --v-theme-on-secondary: #fff;
 
   --vp-c-default-1: var(--vp-c-gray-1);
@@ -95,7 +94,7 @@
  * -------------------------------------------------------------------------- */
 
 body {
-  --primary: #ef2b89!important;
+  --primary: #ef2b89 !important;
 }
 :root {
   --primary-color: #ef2b89;
@@ -105,13 +104,13 @@ body {
 .VPContent {
   background-color: #0c1426 !important;
   color: #fff !important;
-  font-family: 'roboto', sans-serif !important;
+  font-family: "roboto", sans-serif !important;
 }
 
 .tagline {
   background-color: #0c1426 !important;
   color: #fff !important;
-  font-family: 'roboto', sans-serif !important;
+  font-family: "roboto", sans-serif !important;
 }
 /**
  * Component: Custom Block
@@ -133,12 +132,280 @@ body {
   --docsearch-primary-color: var(--vp-c-brand-1) !important;
 }
 
-:root, .VPNav {
+:root,
+.VPNav {
   --vp-nav-bg-color: var(--vp-c-esa-blue);
   --vp-nav-logo-height: 50px;
   background: var(--vp-c-esa-blue);
 }
-.VPNav{
+.VPNav {
   --vp-c-brand-1: rgb(191, 228, 253);
   --vp-c-text-1: white;
+}
+
+/**
+ * Component: Cookie Banner
+ * -------------------------------------------------------------------------- */
+
+.cookie-banner {
+  background-color: #131d33 !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
+  padding: 1.25rem !important;
+  margin: 1.25rem !important;
+  line-height: 1.5;
+}
+
+.cookie-banner p.small-text {
+  color: #e2e8f0 !important;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0 0 1rem 0;
+}
+
+.cookie-banner a.link {
+  color: var(--primary, #ef2b89) !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cookie-banner a.link:hover {
+  opacity: 0.85;
+}
+
+.cookie-banner nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.cookie-banner nav button.small {
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition:
+    opacity 0.2s,
+    background-color 0.2s;
+}
+
+.cookie-banner nav button.small:first-of-type {
+  background-color: var(--primary, #ef2b89);
+  color: #ffffff;
+  border: none;
+}
+
+.cookie-banner nav button.small:first-of-type:hover {
+  opacity: 0.9;
+}
+
+.cookie-banner nav button.small:last-of-type {
+  background-color: transparent;
+  color: #cbd5e1;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.cookie-banner nav button.small:last-of-type:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/**
+ * Component: Cookie Settings Page
+ * -------------------------------------------------------------------------- */
+
+.VPContent .VPPage {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.VPContent .VPPage h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.VPContent .VPPage p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.VPContent .VPPage a.link {
+  color: var(--primary, #ef2b89);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.VPContent .VPPage a.link:hover {
+  opacity: 0.85;
+}
+
+/* Category cards */
+.VPContent .VPPage #Essential,
+.VPContent .VPPage #Analytics {
+  background-color: #131d33;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.VPContent .VPPage #Essential nav,
+.VPContent .VPPage #Analytics nav {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.VPContent .VPPage .max h6.bold {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: #ffffff;
+}
+
+.VPContent .VPPage .max p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Toggle Switch */
+.VPContent .VPPage .switch {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.VPContent .VPPage .switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.VPContent .VPPage .switch span {
+  display: block;
+  position: relative;
+  width: 3rem;
+  height: 1.75rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  transition: background-color 0.2s;
+}
+
+.VPContent .VPPage .switch span::after {
+  content: "";
+  position: absolute;
+  top: 0.2rem;
+  left: 0.25rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.2s;
+}
+
+.VPContent .VPPage .switch input:checked + span {
+  background-color: var(--primary, #ef2b89);
+}
+
+.VPContent .VPPage .switch input:checked + span::after {
+  transform: translateX(1.2rem);
+}
+
+.VPContent .VPPage .switch input:disabled + span {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Accordion details */
+.VPContent .VPPage details {
+  margin-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 0.75rem;
+}
+
+.VPContent .VPPage details summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  user-select: none;
+  font-size: 0.9rem;
+}
+
+.VPContent .VPPage details summary p.primary-text {
+  color: var(--primary, #ef2b89);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Tables */
+.VPContent .VPPage table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+
+.VPContent .VPPage th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  color: #94a3b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.VPContent .VPPage td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  font-size: 0.875rem;
+}
+
+.VPContent .VPPage code {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #f472b6;
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+/* Activity transparency */
+.VPContent .VPPage .activity-transparency {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+  border-left: 3px solid var(--primary, #ef2b89);
+}
+
+.VPContent .VPPage .activity-transparency p {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.VPContent .VPPage .activity-summary-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.VPContent .VPPage .activity-summary-list li {
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
 }
