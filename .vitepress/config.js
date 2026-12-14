@@ -25,7 +25,7 @@ export default defineConfig({
         (function () {
           var u = "https://nix.eox.at/piwik/";
           _paq.push(["setTrackerUrl", u + "matomo.php"]);
-          _paq.push(["setSiteId", "11"]);
+          _paq.push(["setSiteId", "21"]);
           var d = document,
             g = d.createElement("script"),
             s = d.getElementsByTagName("script")[0];
@@ -73,7 +73,7 @@ export default defineConfig({
     theme: {
       brandConfig: {
         analytics: {
-          siteId: 11,
+          siteId: 21,
           activity: {
             preset: "essential",
             include: [
