@@ -7,8 +7,8 @@
     "docs:preview": "vitepress preview"
   },
   "dependencies": {
-    "@eodash/eodash": "https://pkg.pr.new/eodash/eodash/@eodash/eodash@4d7d2a1",
-    "@eox/chart": "https://pkg.pr.new/EOX-A/EOxElements/@eox/chart@db155ab",
+    "@eodash/eodash": "https://pkg.pr.new/eodash/eodash/@eodash/eodash@8644a87",
+    "@eox/chart": "https://pkg.pr.new/EOX-A/EOxElements/@eox/chart@785370c",
     "@eox/pages-theme-eox": "^2.4.1",
     "feather-icons": "^4.29.2",
     "mustache": "^4.2.0",
@@ -16,6 +16,6 @@
     "vue": "^3.5.26"
   },
   "overrides": {
-    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@4d7d2a1"
+    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@8644a87"
   }
 }
