@@ -66,7 +66,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Dashboard', link: '/uc1dashboard/' },
-      // { text: 'UC2 Dashboard', link: '/uc2dashboard/' },
+      { text: 'DESP DESIDE Service', link: 'https://platform.destine.eu/services/service/destination-earth-sea-ice-decision-enhancement/' },
       // { text: 'Stories', link: '/stories/' },
       // { text: 'Editor', link: '/editor/' }
     ],
